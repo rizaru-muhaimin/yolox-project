@@ -281,3 +281,29 @@ Ada. Untuk audiens awam, pertanyaan biasanya berfokus pada **kegunaan, persiapan
 > まず、実際の製品と撮影条件で試験する必要があります。見逃し、誤検出、処理速度を確認し、運用上の基準を満たしてから導入します。
 
 Untuk persiapan, **utamakan nomor 4, 5, 7, 10, 13, dan 20**. Pertanyaan tersebut paling berkaitan dengan keputusan penggunaan di lapangan. Hindari menjanjikan jumlah gambar minimum, akurasi, atau kecepatan tertentu sebelum ada hasil pengujian yang mendukungnya.
+
+
+機械学習分類器の実装（SVM等）
+距離学習の実装
+判定根拠表示機能実装
+PCスペックに合わせた処理最適化実装
+
+
+
+セグメンテーションタスクの実装
+分類モデル量子化実装
+機械学習分類器の実装（SVM等）
+距離学習の実装
+学習画像の拡張機能実装
+判定根拠表示機能実装
+マルチカメラ同期
+フォーカス合成
+モデル・フローバージョン管理機能の実装
+PCスペックに合わせた処理最適化実装
+工場ネットワークとの連携
+画像管理データベースの実装
+リング照明での画像合成機能実装
+複数言語対応（英語以外）
+統計表示機能
+VLM画像判定機能実装
+
