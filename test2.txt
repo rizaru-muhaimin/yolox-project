@@ -185,3 +185,35 @@ YOLOXモデルは、検出精度と処理速度のバランスを考えて選択
 以上で、AIモデルを使った検査と、モデルの作成・動作確認についての説明を終わります。
 
 ご清聴ありがとうございました。
+
+
+1	Present Simple Tense	Kebiasaan, fakta, dan rutinitas
+2	Present Simple vs Present Continuous	Kebiasaan vs aktivitas yang sedang berlangsung
+3	Questions: Do & Does	Membuat pertanyaan dalam Present Simple
+4	Past Simple Tense	Menceritakan kejadian masa lalu
+5	Future Tense	Will vs Going To
+6	Prepositions	In, On, At
+7	There Is / There Are	Menyatakan keberadaan sesuatu
+8	Modal Verbs: Can / Can't	Kemampuan dan kemungkinan
+9	Modal Verbs: Should / Shouldn't	Memberikan saran
+10	Present Perfect Tense	Have/Has + V3
+11	Modal Verbs: Would / Could	Permintaan sopan dan keinginan
+12	Have To / Must / Should	Kewajiban dan saran
+13	Used To	Kebiasaan masa lalu
+14	Be Used To / Get Used To	Sudah terbiasa dan menjadi terbiasa
+15	Present Perfect Continuous	Have/Has Been + V-ing
+16	Past Continuous Tense	Was/Were + V-ing
+17	Past Perfect Tense	Had + V3
+18	Conditional Sentences	Zero, First, Second, Third Conditional
+19	Relative Clauses	Who, Which, That, Where, Whose
+20	Gerund vs Infinitive	Verb-ing vs To + Verb
+21	Passive Voice	Be + V3 dalam berbagai tenses
+22	Reported Speech	Direct dan Indirect Speech
+23	Comparative & Superlative	Faster, Better, The Best, As...As
+24	Quantifiers: Much, Many, Few, Little
+25	Articles: A, An, The
+26	Present Perfect vs Past Simple (Pendalaman)
+27	Past Perfect vs Past Simple (Pendalaman)
+28	Modal Perfect: Should Have, Could Have, Would Have
+29	Conjunctions: Although, Despite, However, Therefore
+30	Grammar Review & Assessment
