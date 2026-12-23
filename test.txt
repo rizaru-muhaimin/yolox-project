@@ -283,7 +283,7 @@ Ada. Untuk audiens awam, pertanyaan biasanya berfokus pada **kegunaan, persiapan
 Untuk persiapan, **utamakan nomor 4, 5, 7, 10, 13, dan 20**. Pertanyaan tersebut paling berkaitan dengan keputusan penggunaan di lapangan. Hindari menjanjikan jumlah gambar minimum, akurasi, atau kecepatan tertentu sebelum ada hasil pengujian yang mendukungnya.
 
 ￥￥￥￥￥
-
+古典的機械学習の実装
 機械学習分類器の実装（SVM等）
 距離学習の実装
 判定根拠表示機能実装
